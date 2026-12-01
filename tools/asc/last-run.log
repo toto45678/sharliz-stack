@@ -1,16 +1,6 @@
-### tools/asc/sales.py
-== SALES 2026-11-23 .. 2026-11-29 | days without a report: ['2026-11-28:404', '2026-11-29:404']
--- units by product type / SKU (1/1F = first-time download, 7/7F = update, 3F = redownload, IA* = in-app purchase)
-  ('1F', 'sharliz-tower-001', 'Sharliz Tower') 1
-  ('3F', 'sharliz-tower-001', 'Sharliz Tower') 1
-  ('7F', 'sharliz-tower-001', 'Sharliz Tower') 26
--- first-time downloads by country: {'IL': 1}
--- first-time downloads by day: {'2026-11-25': 1}
--- proceeds (units x developer proceeds): {}
-### tools/asc/analytics_week.py
-## Page view by day (all / CA): {'2026-11-25': (5, 0), '2026-11-26': (2, 0)}
-## First-time download by day (all / CA): {'2026-11-25': (1, 0)}
-### tools/asc/analytics_src.py
-dates with data: ['2026-11-02', '2026-11-03', '2026-11-04', '2026-11-05', '2026-11-06', '2026-11-07', '2026-11-08', '2026-11-09', '2026-11-10', '2026-11-11', '2026-11-12', '2026-11-13', '2026-11-14', '2026-11-15', '2026-11-16', '2026-11-17', '2026-11-18', '2026-11-19', '2026-11-20', '2026-11-21', '2026-11-22', '2026-11-23', '2026-11-24', '2026-11-25', '2026-11-26', '2026-11-27', '2026-11-28']
-## A 2026-11-16 2026-11-22 {'ALL | Impression | App Store search': 225, 'ALL | Page view | App referrer': 1, 'ALL | Tap | App Store browse': 1, 'ALL | Tap | App Store search': 4, 'IL | Impression | App Store search': 58, 'IL | Tap | App Store search': 3}
-## B 2026-11-23 2026-11-29 {'ALL | Impression | App Store browse': 2, 'ALL | Impression | App Store search': 211, 'ALL | Page view | App Store search': 5, 'ALL | Page view | App referrer': 2, 'ALL | Tap | App Store browse': 1, 'IL | Impression | App Store browse': 1, 'IL | Impression | App Store search': 31, 'IL | Page view | App Store search': 5, 'IL | Page view | App referrer': 1, 'IL | Tap | App Store browse': 1}
+### tools/asc/promo14.py
+1.4 READY_FOR_SALE promo PATCH 200 Christmas comes to the tower! From Dec 15, beat Yeti Freezy in the snow, earn candy canes and a Santa hat. Play free.
+1.3 READY_FOR_SALE promo PATCH 200 Christmas comes to the tower! From Dec 15, beat Yeti Freezy in the snow, earn candy canes and a Santa hat. Play free.
+1.2 READY_FOR_SALE promo PATCH 200 Christmas comes to the tower! From Dec 15, beat Yeti Freezy in the snow, earn candy canes and a Santa hat. Play free.
+1.1 READY_FOR_SALE promo PATCH 200 Christmas comes to the tower! From Dec 15, beat Yeti Freezy in the snow, earn candy canes and a Santa hat. Play free.
+1.0 READY_FOR_SALE promo PATCH 200 Christmas comes to the tower! From Dec 15, beat Yeti Freezy in the snow, earn candy canes and a Santa hat. Play free.
