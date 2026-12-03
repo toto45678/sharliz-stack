@@ -1,7 +1,7 @@
-### tools/asc/analytics_src.py
-dates with data: ['2026-11-02', '2026-11-03', '2026-11-04', '2026-11-05', '2026-11-06', '2026-11-07', '2026-11-08', '2026-11-09', '2026-11-10', '2026-11-11', '2026-11-12', '2026-11-13', '2026-11-14', '2026-11-15', '2026-11-16', '2026-11-17', '2026-11-18', '2026-11-19', '2026-11-20', '2026-11-21', '2026-11-22', '2026-11-23', '2026-11-24', '2026-11-25', '2026-11-26', '2026-11-27', '2026-11-28', '2026-11-29', '2026-11-30']
-## A 2026-11-09 2026-11-30 {'ALL | Impression | App Store browse': 4, 'ALL | Impression | App Store search': 607, 'ALL | Page view | App Store browse': 1, 'ALL | Page view | App Store search': 5, 'ALL | Page view | App referrer': 9, 'ALL | Tap | App Store browse': 3, 'ALL | Tap | App Store search': 4, 'IL | Impression | App Store browse': 3, 'IL | Impression | App Store search': 175, 'IL | Page view | App Store browse': 1, 'IL | Page view | App Store search': 5, 'IL | Page view | App referrer': 4, 'IL | Tap | App Store browse': 2, 'IL | Tap | App Store search': 3}
-## B 2026-11-23 2026-11-30 {'ALL | Impression | App Store browse': 2, 'ALL | Impression | App Store search': 234, 'ALL | Page view | App Store search': 5, 'ALL | Page view | App referrer': 2, 'ALL | Tap | App Store browse': 1, 'IL | Impression | App Store browse': 1, 'IL | Impression | App Store search': 39, 'IL | Page view | App Store search': 5, 'IL | Page view | App referrer': 1, 'IL | Tap | App Store browse': 1}
-### tools/asc/analytics_week.py
-## Page view by day (all / CA): {'2026-11-09': (4, 0), '2026-11-12': (1, 0), '2026-11-13': (1, 1), '2026-11-14': (1, 0), '2026-11-19': (1, 0), '2026-11-25': (5, 0), '2026-11-26': (2, 0)}
-## First-time download by day (all / CA): {'2026-11-10': (1, 0), '2026-11-13': (1, 1), '2026-11-19': (1, 0), '2026-11-25': (1, 0)}
+### tools/asc/sales.py
+== SALES 2026-11-28 .. 2026-12-01 | days without a report: ['2026-11-28:404', '2026-11-29:404', '2026-12-01:404']
+-- units by product type / SKU (1/1F = first-time download, 7/7F = update, 3F = redownload, IA* = in-app purchase)
+  ('7F', 'sharliz-tower-001', 'Sharliz Tower') 1
+-- first-time downloads by country: {}
+-- first-time downloads by day: {}
+-- proceeds (units x developer proceeds): {}
