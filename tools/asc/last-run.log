@@ -1,5 +1,5 @@
 ### tools/asc/sales.py
-== SALES 2026-11-28 .. 2026-12-03 | days without a report: ['2026-11-28:404', '2026-11-29:404', '2026-12-01:404', '2026-12-02:404', '2026-12-03:404']
+== SALES 2026-11-28 .. 2026-12-04 | days without a report: ['2026-11-28:404', '2026-11-29:404', '2026-12-01:404', '2026-12-02:404', '2026-12-03:404', '2026-12-04:404']
 -- units by product type / SKU (1/1F = first-time download, 7/7F = update, 3F = redownload, IA* = in-app purchase)
   ('7F', 'sharliz-tower-001', 'Sharliz Tower') 1
 -- first-time downloads by country: {}
