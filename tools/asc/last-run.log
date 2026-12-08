@@ -1,18 +1,2 @@
-### tools/asc/analytics_iae.py
-reports: 194
-event-ish reports: [('File-System Events API Usage', 'FRAMEWORK_USAGE'), ('App Store Subscription Event Report Standard', 'COMMERCE'), ('App Store Subscription Event Report Detailed', 'COMMERCE')]
-### File-System Events API Usage instances 0
-columns: []
-values: {}
-### App Downloads Standard instances 22
-columns: ['App Apple Identifier', 'App Name', 'App Version', 'Counts', 'Date', 'Device', 'Download Type', 'Page Type', 'Platform Version', 'Pre-Order', 'Source Type', 'Territory']
-values: {'Source Type': ['App Store browse', 'App Store search', 'App referrer', 'Unavailable'], 'Page Type': ['No page', 'Product page', 'Store sheet'], 'Download Type': ['Auto-update', 'First-time download', 'Manual update', 'Redownload']}
-### App Store Discovery and Engagement Standard instances 33
-columns: ['App Apple Identifier', 'App Name', 'Counts', 'Date', 'Device', 'Engagement Type', 'Event', 'Page Type', 'Platform Version', 'Source Type', 'Territory', 'Unique Counts']
-values: {'Source Type': ['App Store browse', 'App Store search', 'App referrer', 'Unavailable'], 'Page Type': ['Media view', 'No page', 'Product page', 'Store sheet'], 'Event': ['Impression', 'Page view', 'Tap']}
-### App Store Subscription Event Report Standard instances 0
-columns: []
-values: {}
-### App Store Subscription Event Report Detailed instances 0
-columns: []
-values: {}
+### tools/asc/iae_state.py
+event Christmas 2026 PUBLISHED 2026-12-01T12:00:00Z 2026-12-15T12:00:00Z
