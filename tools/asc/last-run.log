@@ -1,2 +1,6 @@
-### tools/asc/iae_state.py
-event Christmas 2026 PUBLISHED 2026-12-01T12:00:00Z 2026-12-15T12:00:00Z
+### tools/asc/sales.py
+== SALES 2026-12-06 .. 2026-12-06 | days without a report: ['2026-12-06:404']
+-- units by product type / SKU (1/1F = first-time download, 7/7F = update, 3F = redownload, IA* = in-app purchase)
+-- first-time downloads by country: {}
+-- first-time downloads by day: {}
+-- proceeds (units x developer proceeds): {}
