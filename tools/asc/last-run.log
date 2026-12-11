@@ -1,8 +1,6 @@
 ### tools/asc/sales.py
-== SALES 2026-12-08 .. 2026-12-08 | days without a report: ['2026-12-08:404']
+== SALES 2026-12-09 .. 2026-12-09 | days without a report: ['2026-12-09:404']
 -- units by product type / SKU (1/1F = first-time download, 7/7F = update, 3F = redownload, IA* = in-app purchase)
 -- first-time downloads by country: {}
 -- first-time downloads by day: {}
 -- proceeds (units x developer proceeds): {}
-### tools/asc/ranks15.py
-RANKS15_JSON {"il:בוסים": [6, 36], "il:חללית": [null, 142], "il:הרפתקה": [null, 186], "il:משחק ערימה": [null, 29], "il:קוביות": [null, 195], "il:בנייה": [null, 186], "il:בלוקים": [149, 190], "il:בוס": [null, 175], "il:מגדל": [99, 180], "il:מגדלים": [26, 66], "il:ערימה": [28, 75], "il:איזון": [176, 184], "us:stacker": [null, 149], "us:bosses": [null, 161], "us:spaceship": [null, 180], "us:stickers": [null, 183], "us:block": [null, 197], "us:drop": [null, 183], "us:build": [null, 190], "us:casual": [null, 183], "us:stack tower": [null, 174], "us:sharliz": [1, 66]}
