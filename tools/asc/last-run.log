@@ -1,6 +1,15 @@
-### tools/asc/sales.py
-== SALES 2026-12-11 .. 2026-12-11 | days without a report: ['2026-12-11:404']
--- units by product type / SKU (1/1F = first-time download, 7/7F = update, 3F = redownload, IA* = in-app purchase)
--- first-time downloads by country: {}
--- first-time downloads by day: {}
--- proceeds (units x developer proceeds): {}
+### tools/asc/kw_now.py
+VERSION 1.4 READY_FOR_SALE
+KW 1.4 fr-FR 98 empiler,tour,blocs,construire,équilibre,arcade,famille,enfants,casse-tête,espace,mignon,hors ligne
+KW 1.4 es-MX 96 apilar,torre,bloques,construir,equilibrio,arcade,familia,niños,rompecabezas,espacio,sin internet
+KW 1.4 he 86 ערימה,בלוקים,ילדים,בוס,מדבקות,פאזל,משפחה,ארקייד,איזון,קומות,רהיטים,קוביות,בנייה,מגדלים
+KW 1.4 de-DE 92 stapeln,turm,blöcke,bauen,balance,arcade,familie,kinder,rätsel,weltraum,süß,offline,geschick
+KW 1.4 en-US 95 stack,block,drop,build,balance,casual,arcade,family,kids,puzzle,space,ship,cute,offline,physics
+KW 1.4 ja 54 積み上げ,タワー,ブロック,バランス,カジュアル,アーケード,家族,子供,パズル,宇宙,かわいい,オフライン
+VERSION 1.3 READY_FOR_SALE
+KW 1.3 fr-FR 98 empiler,tour,blocs,construire,équilibre,arcade,famille,enfants,casse-tête,espace,mignon,hors ligne
+KW 1.3 de-DE 92 stapeln,turm,blöcke,bauen,balance,arcade,familie,kinder,rätsel,weltraum,süß,offline,geschick
+KW 1.3 es-MX 96 apilar,torre,bloques,construir,equilibrio,arcade,familia,niños,rompecabezas,espacio,sin internet
+KW 1.3 he 89 ערימה,בלוקים,ילדים,בוס,בית,עיצוב,מדבקות,אלבום,דמויות,פאזל,משפחה,ארקייד,איזון,קומות,רהיטים
+KW 1.3 ja 54 積み上げ,タワー,ブロック,バランス,カジュアル,アーケード,家族,子供,パズル,宇宙,かわいい,オフライン
+KW 1.3 en-US 95 stack,block,drop,build,balance,casual,arcade,family,kids,puzzle,space,ship,cute,offline,physics
