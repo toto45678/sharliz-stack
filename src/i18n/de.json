@@ -1381,7 +1381,33 @@
   "trFloor1": "Stockwerk",
   "hint_boss2": "Besiege den Boss",
   "hint_world2": "Schaffe die Welt",
-  "hint_gold2": "Eine legendäre Leistung"
+  "hint_gold2": "Eine legendäre Leistung",
+  "pnTitle": "Lackiererei",
+  "pnBtn": "Schiff bemalen",
+  "pnCols": "Farben",
+  "pnPats": "Muster",
+  "pnStks": "Sticker",
+  "pnBody": "Rumpf",
+  "pnWings": "Flügel",
+  "pnPatCol": "Musterfarbe",
+  "pnDecals": "Schiff-Sticker",
+  "pnAlbum": "Deine Album-Sticker",
+  "pnAlbumNone": "Sammle Sticker für dein Album und kleb sie auch auf dein Schiff!",
+  "pnMax": "Bis zu {n} Sticker auf einem Schiff",
+  "pnDone": "Fertig",
+  "pnReset": "Neu anfangen",
+  "pnReset2": "Nochmal tippen, um alles zu löschen",
+  "pnHint": "Zieh einen Sticker, wohin du willst. Zieh am runden Griff, um ihn zu drehen oder größer zu machen.",
+  "pnCh1": "Willst du ein eigenes Schiff? Bemal es! Such dir eine Farbe für Rumpf und Flügel aus und ein cooles Muster.",
+  "pnCh2": "Dann kleb Sticker drauf, wo immer du willst! Ziehen, drehen, groß oder klein machen. Dein Design fliegt mit dir!",
+  "pnChBtn": "Los, malen!",
+  "pnSmaller": "Kleiner",
+  "pnBigger": "Größer",
+  "pnTurn": "Drehen",
+  "pnFlip": "Spiegeln",
+  "pnDel": "Entfernen",
+  "pnOrig": "Originalfarbe",
+  "pnNone": "Kein Muster"
  },
  "pairs": {
   "3D boss models (season 1)": "3D-Bossmodelle (Saison 1)",
@@ -2488,6 +2514,8 @@
   "Christmas surprise": "Weihnachtsüberraschung",
   "Ho ho ho! Look who's in the box!": "Ho ho ho! Schau, wer in der Kiste ist!",
   "Secret code": "Geheimcode",
-  "Psst... I know the magic word!": "Psst... ich kenne das Zauberwort!"
+  "Psst... I know the magic word!": "Psst... ich kenne das Zauberwort!",
+  "Ship painter": "Schiffsmalerin",
+  "Stripes, stars and a sticker. Perfect!": "Streifen, Sterne und ein Sticker. Perfekt!"
  }
 }

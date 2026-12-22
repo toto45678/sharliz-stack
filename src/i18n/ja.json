@@ -1381,7 +1381,33 @@
   "trFloor1": "階",
   "hint_boss2": "ボスをたおす",
   "hint_world2": "ワールドをクリア",
-  "hint_gold2": "伝説の大わざ"
+  "hint_gold2": "伝説の大わざ",
+  "pnTitle": "ペイント工房",
+  "pnBtn": "船をぬる",
+  "pnCols": "カラー",
+  "pnPats": "もよう",
+  "pnStks": "シール",
+  "pnBody": "ボディ",
+  "pnWings": "つばさ",
+  "pnPatCol": "もようの色",
+  "pnDecals": "船のシール",
+  "pnAlbum": "アルバムのシール",
+  "pnAlbumNone": "アルバムのシールを集めて、船にもはろう！",
+  "pnMax": "1つの船にシールは{n}枚まで",
+  "pnDone": "できた",
+  "pnReset": "さいしょから",
+  "pnReset2": "もう一度タップですべて消すよ",
+  "pnHint": "シールを好きな場所へドラッグ。丸いハンドルを引くと回したり大きくしたりできるよ。",
+  "pnCh1": "自分だけの船がほしい？ぬっちゃおう！ボディとつばさの色、かっこいいもようをえらんでね。",
+  "pnCh2": "それからシールを好きなところにはろう！動かして、回して、大きくも小さくもできる。きみのデザインがいっしょに飛ぶよ！",
+  "pnChBtn": "ぬろう！",
+  "pnSmaller": "小さく",
+  "pnBigger": "大きく",
+  "pnTurn": "回す",
+  "pnFlip": "反転",
+  "pnDel": "はがす",
+  "pnOrig": "元の色",
+  "pnNone": "もようなし"
  },
  "pairs": {
   "3D boss models (season 1)": "3Dボスモデル(シーズン1)",
@@ -2488,6 +2514,8 @@
   "Christmas surprise": "クリスマスのサプライズ",
   "Ho ho ho! Look who's in the box!": "ホッホッホー！箱の中にいるのはだれかな？",
   "Secret code": "ひみつのコード",
-  "Psst... I know the magic word!": "ないしょ…まほうの言葉を知ってるの！"
+  "Psst... I know the magic word!": "ないしょ…まほうの言葉を知ってるの！",
+  "Ship painter": "船のペインター",
+  "Stripes, stars and a sticker. Perfect!": "しましま、星、そしてシール。カンペキ！"
  }
 }

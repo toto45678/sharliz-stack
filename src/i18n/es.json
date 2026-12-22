@@ -1381,7 +1381,33 @@
   "trFloor1": "piso",
   "hint_boss2": "Vence al jefe",
   "hint_world2": "Termina el mundo",
-  "hint_gold2": "Una hazaña legendaria"
+  "hint_gold2": "Una hazaña legendaria",
+  "pnTitle": "Taller de pintura",
+  "pnBtn": "Pintar la nave",
+  "pnCols": "Colores",
+  "pnPats": "Diseños",
+  "pnStks": "Pegatinas",
+  "pnBody": "Cuerpo",
+  "pnWings": "Alas",
+  "pnPatCol": "Color del diseño",
+  "pnDecals": "Pegatinas de nave",
+  "pnAlbum": "Tus pegatinas del álbum",
+  "pnAlbumNone": "¡Colecciona pegatinas para tu álbum y pégalas también en tu nave!",
+  "pnMax": "Hasta {n} pegatinas en una nave",
+  "pnDone": "Listo",
+  "pnReset": "Empezar de nuevo",
+  "pnReset2": "Toca otra vez para borrar todo",
+  "pnHint": "Arrastra una pegatina a donde quieras. Tira de su asa redonda para girarla o agrandarla.",
+  "pnCh1": "¿Quieres tu propia nave? ¡Píntala! Elige un color para el cuerpo y las alas, y un diseño genial.",
+  "pnCh2": "¡Luego pégale pegatinas donde quieras! Arrástralas, gíralas, hazlas grandes o pequeñas. ¡Tu diseño vuela contigo!",
+  "pnChBtn": "¡A pintar!",
+  "pnSmaller": "Más pequeña",
+  "pnBigger": "Más grande",
+  "pnTurn": "Girar",
+  "pnFlip": "Voltear",
+  "pnDel": "Quitar",
+  "pnOrig": "Color original",
+  "pnNone": "Sin diseño"
  },
  "pairs": {
   "3D boss models (season 1)": "Modelos 3D de jefes (temporada 1)",
@@ -2488,6 +2514,8 @@
   "Christmas surprise": "Sorpresa de Navidad",
   "Ho ho ho! Look who's in the box!": "¡Jo, jo, jo! ¡Mira quién está en la caja!",
   "Secret code": "Código secreto",
-  "Psst... I know the magic word!": "Psst... ¡me sé la palabra mágica!"
+  "Psst... I know the magic word!": "Psst... ¡me sé la palabra mágica!",
+  "Ship painter": "Pintora de naves",
+  "Stripes, stars and a sticker. Perfect!": "Rayas, estrellas y una pegatina. ¡Perfecto!"
  }
 }
