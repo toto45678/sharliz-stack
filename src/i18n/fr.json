@@ -1381,7 +1381,16 @@
   "trFloor1": "étage",
   "hint_boss2": "Bats le boss",
   "hint_world2": "Termine le monde",
-  "hint_gold2": "Un exploit légendaire"
+  "hint_gold2": "Un exploit légendaire",
+  "ps_dragon": "Espace : aura de feu, bloque 10 coups par niveau",
+  "dgGate": "Gagne {n} niveaux spatiaux",
+  "dgBlock": "Bouclier de feu !",
+  "dgBurn": "Brûlé !",
+  "dgGotT": "Costume de dragon !",
+  "dgGot1": "Tu as gagné {n} niveaux spatiaux, tu remportes le COSTUME DE DRAGON !",
+  "dgGot2": "Mets-le dans Mon héros. Dans l'espace, une aura de feu vole autour de ton vaisseau.",
+  "dgGot3": "Elle bloque 10 coups à chaque niveau et brûle tous ceux qui te touchent. À l'attaque !",
+  "dgProg": "Costume de dragon : {a}/{b} niveaux spatiaux gagnés"
  },
  "pairs": {
   "3D boss models (season 1)": "Modèles 3D des boss (saison 1)",
@@ -2488,6 +2497,7 @@
   "Christmas surprise": "Surprise de Noël",
   "Ho ho ho! Look who's in the box!": "Oh oh oh ! Regarde qui est dans la boîte !",
   "Secret code": "Code secret",
-  "Psst... I know the magic word!": "Psst... je connais le mot magique !"
+  "Psst... I know the magic word!": "Psst... je connais le mot magique !",
+  "Dragon suit": "Costume de dragon"
  }
 }

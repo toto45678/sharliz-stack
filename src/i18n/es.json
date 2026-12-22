@@ -1381,7 +1381,16 @@
   "trFloor1": "piso",
   "hint_boss2": "Vence al jefe",
   "hint_world2": "Termina el mundo",
-  "hint_gold2": "Una hazaña legendaria"
+  "hint_gold2": "Una hazaña legendaria",
+  "ps_dragon": "Espacio: aura de fuego bloquea 10 golpes por nivel",
+  "dgGate": "Gana {n} niveles espaciales",
+  "dgBlock": "¡Escudo de fuego!",
+  "dgBurn": "¡Quemado!",
+  "dgGotT": "¡Traje de dragón!",
+  "dgGot1": "¡Ganaste {n} niveles espaciales, así que conseguiste el TRAJE DE DRAGÓN!",
+  "dgGot2": "Póntelo en Mi héroe. En el espacio, un aura de fuego vuela alrededor de tu nave.",
+  "dgGot3": "Bloquea 10 golpes en cada nivel y quema a quien te toque. ¡A por ellos!",
+  "dgProg": "Traje de dragón: {a}/{b} niveles espaciales ganados"
  },
  "pairs": {
   "3D boss models (season 1)": "Modelos 3D de jefes (temporada 1)",
@@ -2488,6 +2497,7 @@
   "Christmas surprise": "Sorpresa de Navidad",
   "Ho ho ho! Look who's in the box!": "¡Jo, jo, jo! ¡Mira quién está en la caja!",
   "Secret code": "Código secreto",
-  "Psst... I know the magic word!": "Psst... ¡me sé la palabra mágica!"
+  "Psst... I know the magic word!": "Psst... ¡me sé la palabra mágica!",
+  "Dragon suit": "Traje de dragón"
  }
 }

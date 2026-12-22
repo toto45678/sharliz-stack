@@ -1381,7 +1381,16 @@
   "trFloor1": "piano",
   "hint_boss2": "Batti il boss",
   "hint_world2": "Completa il mondo",
-  "hint_gold2": "Un'impresa leggendaria"
+  "hint_gold2": "Un'impresa leggendaria",
+  "ps_dragon": "Spazio: aura di fuoco blocca 10 colpi per livello",
+  "dgGate": "Vinci {n} livelli spaziali",
+  "dgBlock": "Scudo di fuoco!",
+  "dgBurn": "Bruciato!",
+  "dgGotT": "Costume da drago!",
+  "dgGot1": "Hai vinto {n} livelli spaziali e hai guadagnato il COSTUME DA DRAGO!",
+  "dgGot2": "Indossalo in Il mio eroe. Nello spazio un'aura di fuoco vola intorno alla tua navicella.",
+  "dgGot3": "Blocca 10 colpi in ogni livello e brucia chiunque ti tocchi. Vai!",
+  "dgProg": "Costume da drago: {a}/{b} livelli spaziali vinti"
  },
  "pairs": {
   "3D boss models (season 1)": "Modelli 3D dei boss (stagione 1)",
@@ -2488,6 +2497,7 @@
   "Christmas surprise": "Sorpresa di Natale",
   "Ho ho ho! Look who's in the box!": "Oh oh oh! Guarda chi c'è nella scatola!",
   "Secret code": "Codice segreto",
-  "Psst... I know the magic word!": "Psst... conosco la parola magica!"
+  "Psst... I know the magic word!": "Psst... conosco la parola magica!",
+  "Dragon suit": "Costume da drago"
  }
 }

@@ -1358,7 +1358,16 @@
   "pg_gold2": "Legend gold",
   "hint_boss2": "Beat the boss",
   "hint_world2": "Finish the world",
-  "hint_gold2": "A legendary feat"
+  "hint_gold2": "A legendary feat",
+  "ps_dragon": "Space: fire aura blocks 10 hits a level",
+  "dgGate": "Win {n} space levels",
+  "dgBlock": "Fire shield!",
+  "dgBurn": "Burned!",
+  "dgGotT": "Dragon suit!",
+  "dgGot1": "You won {n} space levels, so you earned the DRAGON SUIT!",
+  "dgGot2": "Wear it in My hero. In space a fire aura flies around your ship.",
+  "dgGot3": "It blocks 10 hits in every level and burns anyone who touches you. Go get them!",
+  "dgProg": "Dragon suit: {a}/{b} space levels won"
  },
  "pairs": [
   "3D boss models (season 1)",
@@ -1606,6 +1615,7 @@
   "Dragon Scale",
   "Dragon flight",
   "Dragon rider",
+  "Dragon suit",
   "Dream Nightcap",
   "Dream of home",
   "Dreamy harp",

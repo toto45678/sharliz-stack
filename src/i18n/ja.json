@@ -1381,7 +1381,16 @@
   "trFloor1": "階",
   "hint_boss2": "ボスをたおす",
   "hint_world2": "ワールドをクリア",
-  "hint_gold2": "伝説の大わざ"
+  "hint_gold2": "伝説の大わざ",
+  "ps_dragon": "宇宙：炎のオーラが各ステージで10回ガード",
+  "dgGate": "宇宙ステージで{n}回勝つ",
+  "dgBlock": "炎のシールド！",
+  "dgBurn": "燃えた！",
+  "dgGotT": "ドラゴンスーツ！",
+  "dgGot1": "宇宙ステージで{n}回勝ったから、ドラゴンスーツをゲット！",
+  "dgGot2": "「マイヒーロー」で着よう。宇宙では炎のオーラが宇宙船のまわりを飛ぶよ。",
+  "dgGot3": "各ステージで10回の攻撃を防いで、さわった敵を燃やすよ。いけー！",
+  "dgProg": "ドラゴンスーツ：宇宙ステージ {a}/{b} 勝利"
  },
  "pairs": {
   "3D boss models (season 1)": "3Dボスモデル(シーズン1)",
@@ -2488,6 +2497,7 @@
   "Christmas surprise": "クリスマスのサプライズ",
   "Ho ho ho! Look who's in the box!": "ホッホッホー！箱の中にいるのはだれかな？",
   "Secret code": "ひみつのコード",
-  "Psst... I know the magic word!": "ないしょ…まほうの言葉を知ってるの！"
+  "Psst... I know the magic word!": "ないしょ…まほうの言葉を知ってるの！",
+  "Dragon suit": "ドラゴンスーツ"
  }
 }

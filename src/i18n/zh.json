@@ -1381,7 +1381,16 @@
   "trFloor1": "层",
   "hint_boss2": "打败Boss",
   "hint_world2": "通关这个世界",
-  "hint_gold2": "传奇壮举"
+  "hint_gold2": "传奇壮举",
+  "ps_dragon": "太空：火焰光环每关挡住10次攻击",
+  "dgGate": "赢得{n}个太空关卡",
+  "dgBlock": "火焰护盾！",
+  "dgBurn": "烧掉了！",
+  "dgGotT": "龙之装！",
+  "dgGot1": "你赢了{n}个太空关卡，获得了龙之装！",
+  "dgGot2": "在“我的英雄”里穿上它。在太空中，火焰光环会围着你的飞船飞。",
+  "dgGot3": "每关能挡住10次攻击，还会烧掉碰到你的敌人。冲呀！",
+  "dgProg": "龙之装：太空关卡 {a}/{b}"
  },
  "pairs": {
   "3D boss models (season 1)": "3D Boss模型（第1季）",
@@ -2488,6 +2497,7 @@
   "Christmas surprise": "圣诞惊喜",
   "Ho ho ho! Look who's in the box!": "吼吼吼！看看盒子里是谁！",
   "Secret code": "秘密代码",
-  "Psst... I know the magic word!": "嘘……我知道魔法咒语！"
+  "Psst... I know the magic word!": "嘘……我知道魔法咒语！",
+  "Dragon suit": "龙之装"
  }
 }
