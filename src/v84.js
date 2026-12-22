@@ -31,6 +31,9 @@ function dgCheck(){if(dgOwned())return false;const p=dgProg();if(p.a<p.b)return 
 {const _w=spWin;spWin=function(G){const r=_w.apply(this,arguments);if(!G.endless)setTimeout(dgCheck,2600);return r}}
 setTimeout(function dgLobby(){if(dgOwned()||dgProg().a<DG_NEED)return;if(typeof gdBusy==='function'&&gdBusy()||document.querySelector('.ch-pop,.sp-pop,.hs-pop')){setTimeout(dgLobby,4000);return}dgCheck()},6000);
 
+// album sticker s287 'Dragon suit' (game section; art/stk_s287.webp from the graphics department), comes in sticker packs like the other game stickers
+if(typeof SHZ!=='undefined'&&has3('s287')&&!SHZ.some(x=>x[0]==='s287'))SHZ.push(['s287','r','Dragon suit','חליפת דרקון','A fire aura? Nobody touches my ship!','הילת אש? אף אחד לא נוגע לי בחללית!','game']);
+
 /* ---------- the fire aura in a flight ---------- */
 const DG_COLS=['#ffd23f','#ff8a1e','#ff4a1a','#fff3b0'];
 function dgUse(G,x,y,burn){G.fire--;G.fInv=.55;G.fHit=.35;spBurst(G,x,y,DG_COLS,burn?18:10);spText(G,burn?t('dgBurn'):t('dgBlock'),burn?x:G.sx,(burn?y:G.sy)-G.s*(1.6+.45*Math.min(3,G.txt.length)),'#ffb347');
