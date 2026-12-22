@@ -1381,7 +1381,33 @@
   "trFloor1": "kat",
   "hint_boss2": "Boss'u yen",
   "hint_world2": "Dünyayı bitir",
-  "hint_gold2": "Efsanevi bir başarı"
+  "hint_gold2": "Efsanevi bir başarı",
+  "pnTitle": "Boya atölyesi",
+  "pnBtn": "Gemiyi boya",
+  "pnCols": "Renkler",
+  "pnPats": "Desenler",
+  "pnStks": "Çıkartmalar",
+  "pnBody": "Gövde",
+  "pnWings": "Kanatlar",
+  "pnPatCol": "Desen rengi",
+  "pnDecals": "Gemi çıkartmaları",
+  "pnAlbum": "Albümdeki çıkartmaların",
+  "pnAlbumNone": "Albümün için çıkartma topla, onları gemine de yapıştır!",
+  "pnMax": "Bir gemide en fazla {n} çıkartma",
+  "pnDone": "Tamam",
+  "pnReset": "Baştan başla",
+  "pnReset2": "Hepsini silmek için tekrar dokun",
+  "pnHint": "Bir çıkartmayı istediğin yere sürükle. Döndürmek ya da büyütmek için yuvarlak tutamağını çek.",
+  "pnCh1": "Kendi gemin mi olsun? Boya onu! Gövde ve kanatlar için bir renk, bir de havalı bir desen seç.",
+  "pnCh2": "Sonra istediğin yere çıkartma yapıştır! Sürükle, döndür, büyüt ya da küçült. Tasarımın seninle uçar!",
+  "pnChBtn": "Hadi boyayalım!",
+  "pnSmaller": "Küçült",
+  "pnBigger": "Büyüt",
+  "pnTurn": "Döndür",
+  "pnFlip": "Ters çevir",
+  "pnDel": "Kaldır",
+  "pnOrig": "Orijinal renk",
+  "pnNone": "Desen yok"
  },
  "pairs": {
   "3D boss models (season 1)": "3B boss modelleri (sezon 1)",
@@ -2488,6 +2514,8 @@
   "Christmas surprise": "Noel sürprizi",
   "Ho ho ho! Look who's in the box!": "Ho ho ho! Bak kutuda kim var!",
   "Secret code": "Gizli kod",
-  "Psst... I know the magic word!": "Pst... sihirli kelimeyi biliyorum!"
+  "Psst... I know the magic word!": "Pst... sihirli kelimeyi biliyorum!",
+  "Ship painter": "Gemi boyacısı",
+  "Stripes, stars and a sticker. Perfect!": "Çizgiler, yıldızlar ve bir çıkartma. Mükemmel!"
  }
 }

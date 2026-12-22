@@ -1381,7 +1381,33 @@
   "trFloor1": "层",
   "hint_boss2": "打败Boss",
   "hint_world2": "通关这个世界",
-  "hint_gold2": "传奇壮举"
+  "hint_gold2": "传奇壮举",
+  "pnTitle": "喷漆工坊",
+  "pnBtn": "给飞船涂色",
+  "pnCols": "颜色",
+  "pnPats": "图案",
+  "pnStks": "贴纸",
+  "pnBody": "机身",
+  "pnWings": "机翼",
+  "pnPatCol": "图案颜色",
+  "pnDecals": "飞船贴纸",
+  "pnAlbum": "你的相册贴纸",
+  "pnAlbumNone": "收集相册贴纸，也能贴到你的飞船上！",
+  "pnMax": "一艘飞船最多贴 {n} 张贴纸",
+  "pnDone": "完成",
+  "pnReset": "重新开始",
+  "pnReset2": "再点一次就全部清除",
+  "pnHint": "把贴纸拖到任何地方。拉动圆形把手可以旋转或放大它。",
+  "pnCh1": "想要一艘自己的飞船吗？来涂色吧！给机身和机翼选颜色，再挑一个酷炫的图案。",
+  "pnCh2": "然后把贴纸贴在任何地方！拖动、旋转、放大或缩小。你的设计会和你一起飞！",
+  "pnChBtn": "开始涂色！",
+  "pnSmaller": "缩小",
+  "pnBigger": "放大",
+  "pnTurn": "旋转",
+  "pnFlip": "翻转",
+  "pnDel": "移除",
+  "pnOrig": "原来的颜色",
+  "pnNone": "无图案"
  },
  "pairs": {
   "3D boss models (season 1)": "3D Boss模型（第1季）",
@@ -2488,6 +2514,8 @@
   "Christmas surprise": "圣诞惊喜",
   "Ho ho ho! Look who's in the box!": "吼吼吼！看看盒子里是谁！",
   "Secret code": "秘密代码",
-  "Psst... I know the magic word!": "嘘……我知道魔法咒语！"
+  "Psst... I know the magic word!": "嘘……我知道魔法咒语！",
+  "Ship painter": "飞船画家",
+  "Stripes, stars and a sticker. Perfect!": "条纹、星星和一张贴纸。完美！"
  }
 }

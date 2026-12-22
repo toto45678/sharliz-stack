@@ -1381,7 +1381,33 @@
   "trFloor1": "piano",
   "hint_boss2": "Batti il boss",
   "hint_world2": "Completa il mondo",
-  "hint_gold2": "Un'impresa leggendaria"
+  "hint_gold2": "Un'impresa leggendaria",
+  "pnTitle": "Officina di verniciatura",
+  "pnBtn": "Dipingi la navicella",
+  "pnCols": "Colori",
+  "pnPats": "Fantasie",
+  "pnStks": "Adesivi",
+  "pnBody": "Scafo",
+  "pnWings": "Ali",
+  "pnPatCol": "Colore fantasia",
+  "pnDecals": "Adesivi navicella",
+  "pnAlbum": "I tuoi adesivi dell’album",
+  "pnAlbumNone": "Colleziona adesivi per il tuo album e attaccali anche sulla tua navicella!",
+  "pnMax": "Fino a {n} adesivi su una navicella",
+  "pnDone": "Fatto",
+  "pnReset": "Ricomincia",
+  "pnReset2": "Tocca di nuovo per cancellare tutto",
+  "pnHint": "Trascina un adesivo dove vuoi. Tira la maniglia rotonda per ruotarlo o ingrandirlo.",
+  "pnCh1": "Vuoi una navicella tutta tua? Dipingila! Scegli un colore per lo scafo e le ali, e una fantasia fighissima.",
+  "pnCh2": "Poi attacca gli adesivi dove vuoi! Trascinali, ruotali, falli grandi o piccoli. Il tuo design vola con te!",
+  "pnChBtn": "Si dipinge!",
+  "pnSmaller": "Più piccolo",
+  "pnBigger": "Più grande",
+  "pnTurn": "Ruota",
+  "pnFlip": "Specchia",
+  "pnDel": "Togli",
+  "pnOrig": "Colore originale",
+  "pnNone": "Nessuna fantasia"
  },
  "pairs": {
   "3D boss models (season 1)": "Modelli 3D dei boss (stagione 1)",
@@ -2488,6 +2514,8 @@
   "Christmas surprise": "Sorpresa di Natale",
   "Ho ho ho! Look who's in the box!": "Oh oh oh! Guarda chi c'è nella scatola!",
   "Secret code": "Codice segreto",
-  "Psst... I know the magic word!": "Psst... conosco la parola magica!"
+  "Psst... I know the magic word!": "Psst... conosco la parola magica!",
+  "Ship painter": "Pittrice di navicelle",
+  "Stripes, stars and a sticker. Perfect!": "Strisce, stelle e un adesivo. Perfetto!"
  }
 }

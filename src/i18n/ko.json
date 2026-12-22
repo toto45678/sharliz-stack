@@ -1381,7 +1381,33 @@
   "trFloor1": "층",
   "hint_boss2": "보스 격파",
   "hint_world2": "월드 완료",
-  "hint_gold2": "전설의 업적"
+  "hint_gold2": "전설의 업적",
+  "pnTitle": "페인트 공방",
+  "pnBtn": "우주선 칠하기",
+  "pnCols": "색깔",
+  "pnPats": "무늬",
+  "pnStks": "스티커",
+  "pnBody": "몸체",
+  "pnWings": "날개",
+  "pnPatCol": "무늬 색",
+  "pnDecals": "우주선 스티커",
+  "pnAlbum": "앨범 스티커",
+  "pnAlbumNone": "앨범 스티커를 모아서 우주선에도 붙여 보세요!",
+  "pnMax": "우주선 하나에 스티커 최대 {n}개",
+  "pnDone": "완료",
+  "pnReset": "처음부터",
+  "pnReset2": "한 번 더 누르면 모두 지워져요",
+  "pnHint": "스티커를 원하는 곳으로 끌어요. 동그란 손잡이를 당기면 돌리거나 키울 수 있어요.",
+  "pnCh1": "나만의 우주선을 원해요? 칠해 보세요! 몸체와 날개 색, 멋진 무늬를 골라요.",
+  "pnCh2": "그다음 원하는 곳에 스티커를 붙여요! 끌고, 돌리고, 크게 작게 바꿔요. 내 디자인이 함께 날아가요!",
+  "pnChBtn": "칠해 보자!",
+  "pnSmaller": "작게",
+  "pnBigger": "크게",
+  "pnTurn": "돌리기",
+  "pnFlip": "뒤집기",
+  "pnDel": "떼기",
+  "pnOrig": "원래 색",
+  "pnNone": "무늬 없음"
  },
  "pairs": {
   "3D boss models (season 1)": "3D 보스 모델 (시즌 1)",
@@ -2488,6 +2514,8 @@
   "Christmas surprise": "크리스마스 깜짝 선물",
   "Ho ho ho! Look who's in the box!": "호호호! 상자 안에 누가 있는지 봐!",
   "Secret code": "비밀 코드",
-  "Psst... I know the magic word!": "쉿... 나 마법의 주문을 알아!"
+  "Psst... I know the magic word!": "쉿... 나 마법의 주문을 알아!",
+  "Ship painter": "우주선 페인터",
+  "Stripes, stars and a sticker. Perfect!": "줄무늬, 별, 그리고 스티커. 완벽해!"
  }
 }

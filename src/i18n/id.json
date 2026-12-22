@@ -1381,7 +1381,33 @@
   "trFloor1": "lantai",
   "hint_boss2": "Kalahkan bosnya",
   "hint_world2": "Selesaikan dunianya",
-  "hint_gold2": "Prestasi legendaris"
+  "hint_gold2": "Prestasi legendaris",
+  "pnTitle": "Bengkel cat",
+  "pnBtn": "Cat pesawatnya",
+  "pnCols": "Warna",
+  "pnPats": "Motif",
+  "pnStks": "Stiker",
+  "pnBody": "Badan",
+  "pnWings": "Sayap",
+  "pnPatCol": "Warna motif",
+  "pnDecals": "Stiker pesawat",
+  "pnAlbum": "Stiker album kamu",
+  "pnAlbumNone": "Kumpulkan stiker untuk albummu dan tempel juga di pesawatmu!",
+  "pnMax": "Paling banyak {n} stiker di satu pesawat",
+  "pnDone": "Selesai",
+  "pnReset": "Mulai lagi",
+  "pnReset2": "Ketuk lagi untuk menghapus semuanya",
+  "pnHint": "Seret stiker ke mana saja. Tarik pegangan bulatnya untuk memutar atau memperbesarnya.",
+  "pnCh1": "Mau pesawat sendiri? Cat saja! Pilih warna untuk badan dan sayap, plus motif yang keren.",
+  "pnCh2": "Lalu tempel stiker di mana saja! Seret, putar, buat besar atau kecil. Desainmu terbang bersamamu!",
+  "pnChBtn": "Ayo mengecat!",
+  "pnSmaller": "Lebih kecil",
+  "pnBigger": "Lebih besar",
+  "pnTurn": "Putar",
+  "pnFlip": "Cermin",
+  "pnDel": "Lepas",
+  "pnOrig": "Warna asli",
+  "pnNone": "Tanpa motif"
  },
  "pairs": {
   "3D boss models (season 1)": "Model bos 3D (musim 1)",
@@ -2488,6 +2514,8 @@
   "Christmas surprise": "Kejutan Natal",
   "Ho ho ho! Look who's in the box!": "Ho ho ho! Lihat siapa di dalam kotak!",
   "Secret code": "Kode rahasia",
-  "Psst... I know the magic word!": "Ssst... aku tahu kata ajaibnya!"
+  "Psst... I know the magic word!": "Ssst... aku tahu kata ajaibnya!",
+  "Ship painter": "Pelukis pesawat",
+  "Stripes, stars and a sticker. Perfect!": "Garis, bintang, dan stiker. Sempurna!"
  }
 }

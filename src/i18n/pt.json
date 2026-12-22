@@ -1381,7 +1381,33 @@
   "trFloor1": "andar",
   "hint_boss2": "Derrote o chefão",
   "hint_world2": "Conclua o mundo",
-  "hint_gold2": "Uma façanha lendária"
+  "hint_gold2": "Uma façanha lendária",
+  "pnTitle": "Oficina de pintura",
+  "pnBtn": "Pintar a nave",
+  "pnCols": "Cores",
+  "pnPats": "Padrões",
+  "pnStks": "Adesivos",
+  "pnBody": "Corpo",
+  "pnWings": "Asas",
+  "pnPatCol": "Cor do padrão",
+  "pnDecals": "Adesivos da nave",
+  "pnAlbum": "Seus adesivos do álbum",
+  "pnAlbumNone": "Colecione adesivos para o seu álbum e cole-os também na sua nave!",
+  "pnMax": "Até {n} adesivos em uma nave",
+  "pnDone": "Pronto",
+  "pnReset": "Começar de novo",
+  "pnReset2": "Toque de novo para apagar tudo",
+  "pnHint": "Arraste um adesivo para onde quiser. Puxe a alça redonda para girá-lo ou aumentá-lo.",
+  "pnCh1": "Quer uma nave só sua? Pinte! Escolha uma cor para o corpo e as asas, e um padrão bem legal.",
+  "pnCh2": "Depois cole adesivos onde quiser! Arraste, gire, deixe grande ou pequeno. Seu design voa com você!",
+  "pnChBtn": "Bora pintar!",
+  "pnSmaller": "Menor",
+  "pnBigger": "Maior",
+  "pnTurn": "Girar",
+  "pnFlip": "Espelhar",
+  "pnDel": "Remover",
+  "pnOrig": "Cor original",
+  "pnNone": "Sem padrão"
  },
  "pairs": {
   "3D boss models (season 1)": "Modelos 3D dos chefões (temporada 1)",
@@ -2488,6 +2514,8 @@
   "Christmas surprise": "Surpresa de Natal",
   "Ho ho ho! Look who's in the box!": "Ho ho ho! Olha quem está na caixa!",
   "Secret code": "Código secreto",
-  "Psst... I know the magic word!": "Psiu... eu sei a palavra mágica!"
+  "Psst... I know the magic word!": "Psiu... eu sei a palavra mágica!",
+  "Ship painter": "Pintora de naves",
+  "Stripes, stars and a sticker. Perfect!": "Listras, estrelas e um adesivo. Perfeito!"
  }
 }
