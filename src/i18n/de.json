@@ -1381,7 +1381,16 @@
   "trFloor1": "Stockwerk",
   "hint_boss2": "Besiege den Boss",
   "hint_world2": "Schaffe die Welt",
-  "hint_gold2": "Eine legendäre Leistung"
+  "hint_gold2": "Eine legendäre Leistung",
+  "ps_dragon": "Weltall: Feuer-Aura blockt 10 Treffer pro Level",
+  "dgGate": "Gewinne {n} Weltraum-Level",
+  "dgBlock": "Feuerschild!",
+  "dgBurn": "Verbrannt!",
+  "dgGotT": "Drachenanzug!",
+  "dgGot1": "Du hast {n} Weltraum-Level gewonnen und dir den DRACHENANZUG verdient!",
+  "dgGot2": "Zieh ihn in Mein Held an. Im Weltall fliegt eine Feuer-Aura um dein Schiff.",
+  "dgGot3": "Sie blockt 10 Treffer in jedem Level und verbrennt jeden, der dich berührt. Los geht's!",
+  "dgProg": "Drachenanzug: {a}/{b} Weltraum-Level gewonnen"
  },
  "pairs": {
   "3D boss models (season 1)": "3D-Bossmodelle (Saison 1)",
@@ -2488,6 +2497,8 @@
   "Christmas surprise": "Weihnachtsüberraschung",
   "Ho ho ho! Look who's in the box!": "Ho ho ho! Schau, wer in der Kiste ist!",
   "Secret code": "Geheimcode",
-  "Psst... I know the magic word!": "Psst... ich kenne das Zauberwort!"
+  "Psst... I know the magic word!": "Psst... ich kenne das Zauberwort!",
+  "Dragon suit": "Drachenanzug",
+  "A fire aura? Nobody touches my ship!": "Eine Feuer-Aura? Keiner fasst mein Schiff an!"
  }
 }

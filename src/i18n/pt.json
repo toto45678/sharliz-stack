@@ -1381,7 +1381,16 @@
   "trFloor1": "andar",
   "hint_boss2": "Derrote o chefão",
   "hint_world2": "Conclua o mundo",
-  "hint_gold2": "Uma façanha lendária"
+  "hint_gold2": "Uma façanha lendária",
+  "ps_dragon": "Espaço: aura de fogo bloqueia 10 golpes por fase",
+  "dgGate": "Vença {n} fases espaciais",
+  "dgBlock": "Escudo de fogo!",
+  "dgBurn": "Queimado!",
+  "dgGotT": "Traje de dragão!",
+  "dgGot1": "Você venceu {n} fases espaciais e ganhou o TRAJE DE DRAGÃO!",
+  "dgGot2": "Vista-o em Meu herói. No espaço, uma aura de fogo voa ao redor da sua nave.",
+  "dgGot3": "Ela bloqueia 10 golpes em cada fase e queima quem tocar em você. Vai lá!",
+  "dgProg": "Traje de dragão: {a}/{b} fases espaciais vencidas"
  },
  "pairs": {
   "3D boss models (season 1)": "Modelos 3D dos chefões (temporada 1)",
@@ -2488,6 +2497,8 @@
   "Christmas surprise": "Surpresa de Natal",
   "Ho ho ho! Look who's in the box!": "Ho ho ho! Olha quem está na caixa!",
   "Secret code": "Código secreto",
-  "Psst... I know the magic word!": "Psiu... eu sei a palavra mágica!"
+  "Psst... I know the magic word!": "Psiu... eu sei a palavra mágica!",
+  "Dragon suit": "Traje de dragão",
+  "A fire aura? Nobody touches my ship!": "Uma aura de fogo? Ninguém toca na minha nave!"
  }
 }
