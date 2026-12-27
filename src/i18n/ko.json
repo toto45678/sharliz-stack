@@ -1381,7 +1381,16 @@
   "trFloor1": "층",
   "hint_boss2": "보스 격파",
   "hint_world2": "월드 완료",
-  "hint_gold2": "전설의 업적"
+  "hint_gold2": "전설의 업적",
+  "ps_dragon": "우주: 불꽃 오라가 레벨마다 10번 막아요",
+  "dgGate": "우주 레벨 {n}개 승리",
+  "dgBlock": "불꽃 방패!",
+  "dgBurn": "불탔다!",
+  "dgGotT": "드래곤 슈트!",
+  "dgGot1": "우주 레벨 {n}개를 이겨서 드래곤 슈트를 얻었어요!",
+  "dgGot2": "내 히어로에서 입어 보세요. 우주에서는 불꽃 오라가 우주선 주위를 날아요.",
+  "dgGot3": "레벨마다 10번의 공격을 막고, 닿는 적은 모두 태워요. 가자!",
+  "dgProg": "드래곤 슈트: 우주 레벨 {a}/{b} 승리"
  },
  "pairs": {
   "3D boss models (season 1)": "3D 보스 모델 (시즌 1)",
@@ -2488,6 +2497,8 @@
   "Christmas surprise": "크리스마스 깜짝 선물",
   "Ho ho ho! Look who's in the box!": "호호호! 상자 안에 누가 있는지 봐!",
   "Secret code": "비밀 코드",
-  "Psst... I know the magic word!": "쉿... 나 마법의 주문을 알아!"
+  "Psst... I know the magic word!": "쉿... 나 마법의 주문을 알아!",
+  "Dragon suit": "드래곤 슈트",
+  "A fire aura? Nobody touches my ship!": "불꽃 오라? 아무도 내 우주선에 못 닿아!"
  }
 }

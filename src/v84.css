@@ -1,0 +1,8 @@
+/* v84 dragon suit: the fire aura's charges beside the hearts, and the dragon suit progress in the garage */
+.sp-fire{display:flex;align-items:center;gap:2px;direction:ltr;padding:1px 7px 1px 4px;border-radius:999px;background:rgba(255,110,20,.22);border:1.5px solid rgba(255,170,60,.7);color:#ffe9b0;font-weight:900;font-size:15px;line-height:1}
+.sp-fire b{min-width:1.1em;text-align:center}
+.sp-fire.out{filter:grayscale(1) brightness(.6);opacity:.6}
+.sp-dgp{display:flex;align-items:center;gap:6px;padding:6px 10px;margin:0 0 6px;border-radius:12px;background:rgba(255,120,30,.14);border:1.5px solid rgba(255,160,60,.55);color:#ffe9c4;font-weight:800;font-size:13px}
+.sp-dgp span{flex:1;min-width:0}
+.sp-dgp i{flex:0 0 64px;height:8px;border-radius:5px;background:rgba(0,0,0,.35);overflow:hidden}
+.sp-dgp em{display:block;height:100%;background:linear-gradient(90deg,#ffd23f,#ff7a1a)}

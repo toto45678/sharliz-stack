@@ -1381,7 +1381,16 @@
   "trFloor1": "kat",
   "hint_boss2": "Boss'u yen",
   "hint_world2": "Dünyayı bitir",
-  "hint_gold2": "Efsanevi bir başarı"
+  "hint_gold2": "Efsanevi bir başarı",
+  "ps_dragon": "Uzay: ateş aurası her bölümde 10 vuruşu engeller",
+  "dgGate": "{n} uzay bölümü kazan",
+  "dgBlock": "Ateş kalkanı!",
+  "dgBurn": "Yandı!",
+  "dgGotT": "Ejderha kostümü!",
+  "dgGot1": "{n} uzay bölümü kazandın ve EJDERHA KOSTÜMÜNÜ kazandın!",
+  "dgGot2": "Kahramanım bölümünden giy. Uzayda geminin etrafında bir ateş aurası uçar.",
+  "dgGot3": "Her bölümde 10 vuruşu engeller ve sana dokunan herkesi yakar. Hadi!",
+  "dgProg": "Ejderha kostümü: {a}/{b} uzay bölümü kazanıldı"
  },
  "pairs": {
   "3D boss models (season 1)": "3B boss modelleri (sezon 1)",
@@ -2488,6 +2497,8 @@
   "Christmas surprise": "Noel sürprizi",
   "Ho ho ho! Look who's in the box!": "Ho ho ho! Bak kutuda kim var!",
   "Secret code": "Gizli kod",
-  "Psst... I know the magic word!": "Pst... sihirli kelimeyi biliyorum!"
+  "Psst... I know the magic word!": "Pst... sihirli kelimeyi biliyorum!",
+  "Dragon suit": "Ejderha kostümü",
+  "A fire aura? Nobody touches my ship!": "Ateş aurası mı? Kimse gemime dokunamaz!"
  }
 }

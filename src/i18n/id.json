@@ -1381,7 +1381,16 @@
   "trFloor1": "lantai",
   "hint_boss2": "Kalahkan bosnya",
   "hint_world2": "Selesaikan dunianya",
-  "hint_gold2": "Prestasi legendaris"
+  "hint_gold2": "Prestasi legendaris",
+  "ps_dragon": "Luar angkasa: aura api menahan 10 serangan per level",
+  "dgGate": "Menangkan {n} level luar angkasa",
+  "dgBlock": "Perisai api!",
+  "dgBurn": "Terbakar!",
+  "dgGotT": "Kostum naga!",
+  "dgGot1": "Kamu menang di {n} level luar angkasa, jadi kamu dapat KOSTUM NAGA!",
+  "dgGot2": "Pakai di Pahlawanku. Di luar angkasa, aura api terbang mengelilingi pesawatmu.",
+  "dgGot3": "Aura ini menahan 10 serangan di setiap level dan membakar siapa pun yang menyentuhmu. Ayo!",
+  "dgProg": "Kostum naga: {a}/{b} level luar angkasa dimenangkan"
  },
  "pairs": {
   "3D boss models (season 1)": "Model bos 3D (musim 1)",
@@ -2488,6 +2497,8 @@
   "Christmas surprise": "Kejutan Natal",
   "Ho ho ho! Look who's in the box!": "Ho ho ho! Lihat siapa di dalam kotak!",
   "Secret code": "Kode rahasia",
-  "Psst... I know the magic word!": "Ssst... aku tahu kata ajaibnya!"
+  "Psst... I know the magic word!": "Ssst... aku tahu kata ajaibnya!",
+  "Dragon suit": "Kostum naga",
+  "A fire aura? Nobody touches my ship!": "Aura api? Tak ada yang bisa menyentuh pesawatku!"
  }
 }
