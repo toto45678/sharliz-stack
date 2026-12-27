@@ -1390,7 +1390,33 @@
   "dgGot1": "Du hast {n} Weltraum-Level gewonnen und dir den DRACHENANZUG verdient!",
   "dgGot2": "Zieh ihn in Mein Held an. Im Weltall fliegt eine Feuer-Aura um dein Schiff.",
   "dgGot3": "Sie blockt 10 Treffer in jedem Level und verbrennt jeden, der dich berührt. Los geht's!",
-  "dgProg": "Drachenanzug: {a}/{b} Weltraum-Level gewonnen"
+  "dgProg": "Drachenanzug: {a}/{b} Weltraum-Level gewonnen",
+  "pnTitle": "Lackiererei",
+  "pnBtn": "Schiff bemalen",
+  "pnCols": "Farben",
+  "pnPats": "Muster",
+  "pnStks": "Sticker",
+  "pnBody": "Rumpf",
+  "pnWings": "Flügel",
+  "pnPatCol": "Musterfarbe",
+  "pnDecals": "Schiff-Sticker",
+  "pnAlbum": "Deine Album-Sticker",
+  "pnAlbumNone": "Sammle Sticker für dein Album und kleb sie auch auf dein Schiff!",
+  "pnMax": "Bis zu {n} Sticker auf einem Schiff",
+  "pnDone": "Fertig",
+  "pnReset": "Neu anfangen",
+  "pnReset2": "Nochmal tippen, um alles zu löschen",
+  "pnHint": "Zieh einen Sticker, wohin du willst. Zieh am runden Griff, um ihn zu drehen oder größer zu machen.",
+  "pnCh1": "Willst du ein eigenes Schiff? Bemal es! Such dir eine Farbe für Rumpf und Flügel aus und ein cooles Muster.",
+  "pnCh2": "Dann kleb Sticker drauf, wo immer du willst! Ziehen, drehen, groß oder klein machen. Dein Design fliegt mit dir!",
+  "pnChBtn": "Los, malen!",
+  "pnSmaller": "Kleiner",
+  "pnBigger": "Größer",
+  "pnTurn": "Drehen",
+  "pnFlip": "Spiegeln",
+  "pnDel": "Entfernen",
+  "pnOrig": "Originalfarbe",
+  "pnNone": "Kein Muster"
  },
  "pairs": {
   "3D boss models (season 1)": "3D-Bossmodelle (Saison 1)",
@@ -2499,6 +2525,8 @@
   "Secret code": "Geheimcode",
   "Psst... I know the magic word!": "Psst... ich kenne das Zauberwort!",
   "Dragon suit": "Drachenanzug",
-  "A fire aura? Nobody touches my ship!": "Eine Feuer-Aura? Keiner fasst mein Schiff an!"
+  "A fire aura? Nobody touches my ship!": "Eine Feuer-Aura? Keiner fasst mein Schiff an!",
+  "Ship painter": "Schiffsmalerin",
+  "Stripes, stars and a sticker. Perfect!": "Streifen, Sterne und ein Sticker. Perfekt!"
  }
 }

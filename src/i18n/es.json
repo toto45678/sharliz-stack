@@ -1390,7 +1390,33 @@
   "dgGot1": "¡Ganaste {n} niveles espaciales, así que conseguiste el TRAJE DE DRAGÓN!",
   "dgGot2": "Póntelo en Mi héroe. En el espacio, un aura de fuego vuela alrededor de tu nave.",
   "dgGot3": "Bloquea 10 golpes en cada nivel y quema a quien te toque. ¡A por ellos!",
-  "dgProg": "Traje de dragón: {a}/{b} niveles espaciales ganados"
+  "dgProg": "Traje de dragón: {a}/{b} niveles espaciales ganados",
+  "pnTitle": "Taller de pintura",
+  "pnBtn": "Pintar la nave",
+  "pnCols": "Colores",
+  "pnPats": "Diseños",
+  "pnStks": "Pegatinas",
+  "pnBody": "Cuerpo",
+  "pnWings": "Alas",
+  "pnPatCol": "Color del diseño",
+  "pnDecals": "Pegatinas de nave",
+  "pnAlbum": "Tus pegatinas del álbum",
+  "pnAlbumNone": "¡Colecciona pegatinas para tu álbum y pégalas también en tu nave!",
+  "pnMax": "Hasta {n} pegatinas en una nave",
+  "pnDone": "Listo",
+  "pnReset": "Empezar de nuevo",
+  "pnReset2": "Toca otra vez para borrar todo",
+  "pnHint": "Arrastra una pegatina a donde quieras. Tira de su asa redonda para girarla o agrandarla.",
+  "pnCh1": "¿Quieres tu propia nave? ¡Píntala! Elige un color para el cuerpo y las alas, y un diseño genial.",
+  "pnCh2": "¡Luego pégale pegatinas donde quieras! Arrástralas, gíralas, hazlas grandes o pequeñas. ¡Tu diseño vuela contigo!",
+  "pnChBtn": "¡A pintar!",
+  "pnSmaller": "Más pequeña",
+  "pnBigger": "Más grande",
+  "pnTurn": "Girar",
+  "pnFlip": "Voltear",
+  "pnDel": "Quitar",
+  "pnOrig": "Color original",
+  "pnNone": "Sin diseño"
  },
  "pairs": {
   "3D boss models (season 1)": "Modelos 3D de jefes (temporada 1)",
@@ -2499,6 +2525,8 @@
   "Secret code": "Código secreto",
   "Psst... I know the magic word!": "Psst... ¡me sé la palabra mágica!",
   "Dragon suit": "Traje de dragón",
-  "A fire aura? Nobody touches my ship!": "¿Un aura de fuego? ¡Nadie toca mi nave!"
+  "A fire aura? Nobody touches my ship!": "¿Un aura de fuego? ¡Nadie toca mi nave!",
+  "Ship painter": "Pintora de naves",
+  "Stripes, stars and a sticker. Perfect!": "Rayas, estrellas y una pegatina. ¡Perfecto!"
  }
 }

@@ -1390,7 +1390,33 @@
   "dgGot1": "Tu as gagné {n} niveaux spatiaux, tu remportes le COSTUME DE DRAGON !",
   "dgGot2": "Mets-le dans Mon héros. Dans l'espace, une aura de feu vole autour de ton vaisseau.",
   "dgGot3": "Elle bloque 10 coups à chaque niveau et brûle tous ceux qui te touchent. À l'attaque !",
-  "dgProg": "Costume de dragon : {a}/{b} niveaux spatiaux gagnés"
+  "dgProg": "Costume de dragon : {a}/{b} niveaux spatiaux gagnés",
+  "pnTitle": "Atelier peinture",
+  "pnBtn": "Peindre le vaisseau",
+  "pnCols": "Couleurs",
+  "pnPats": "Motifs",
+  "pnStks": "Stickers",
+  "pnBody": "Coque",
+  "pnWings": "Ailes",
+  "pnPatCol": "Couleur du motif",
+  "pnDecals": "Stickers de vaisseau",
+  "pnAlbum": "Tes stickers de l’album",
+  "pnAlbumNone": "Collectionne des stickers pour ton album et colle-les aussi sur ton vaisseau !",
+  "pnMax": "Jusqu’à {n} stickers sur un vaisseau",
+  "pnDone": "Terminé",
+  "pnReset": "Recommencer",
+  "pnReset2": "Touche encore pour tout effacer",
+  "pnHint": "Fais glisser un sticker où tu veux. Tire sa poignée ronde pour le tourner ou l’agrandir.",
+  "pnCh1": "Tu veux ton propre vaisseau ? Peins-le ! Choisis une couleur pour la coque et les ailes, et un motif trop cool.",
+  "pnCh2": "Ensuite, colle des stickers où tu veux ! Fais-les glisser, tourner, grandir ou rapetisser. Ton design vole avec toi !",
+  "pnChBtn": "À la peinture !",
+  "pnSmaller": "Plus petit",
+  "pnBigger": "Plus grand",
+  "pnTurn": "Tourner",
+  "pnFlip": "Retourner",
+  "pnDel": "Retirer",
+  "pnOrig": "Couleur d’origine",
+  "pnNone": "Sans motif"
  },
  "pairs": {
   "3D boss models (season 1)": "Modèles 3D des boss (saison 1)",
@@ -2499,6 +2525,8 @@
   "Secret code": "Code secret",
   "Psst... I know the magic word!": "Psst... je connais le mot magique !",
   "Dragon suit": "Costume de dragon",
-  "A fire aura? Nobody touches my ship!": "Une aura de feu ? Personne ne touche mon vaisseau !"
+  "A fire aura? Nobody touches my ship!": "Une aura de feu ? Personne ne touche mon vaisseau !",
+  "Ship painter": "Peintre de vaisseaux",
+  "Stripes, stars and a sticker. Perfect!": "Des rayures, des étoiles et un sticker. Parfait !"
  }
 }

@@ -91,7 +91,7 @@ function spDrawShip(g,x,y,s,o){const T=o.t||0,K='#201c24';g.save();g.translate(x
   const fl=(o.flame==null?1:o.flame)*(1+Math.sin(T*40)*.12);{const gr=g.createLinearGradient(0,s*.55,0,s*(1.1+.6*fl));gr.addColorStop(0,'#fff6c2');gr.addColorStop(.35,'#ffb23f');gr.addColorStop(1,'rgba(255,80,60,0)');g.fillStyle=gr;
     g.beginPath();g.moveTo(-s*.2,s*.55);g.quadraticCurveTo(0,s*(1.25+.7*fl),s*.2,s*.55);g.fill();if(o.rainbow){g.globalAlpha=.6;g.fillStyle=`hsl(${(T*300)%360},90%,65%)`;g.beginPath();g.moveTo(-s*.1,s*.6);g.quadraticCurveTo(0,s*(1+.5*fl),s*.1,s*.6);g.fill();g.globalAlpha=1}}
   const pn=spShipPic(o);if(pn){const im=hzPic(pn),dm=SP_DOME[pn]||{x:.5,y:.371,r:.14},w=s*.294/dm.r,h=w*im.naturalHeight/im.naturalWidth,y0=-s*.68-dm.y*h,x0=-dm.x*w;g.rotate(-(o.tilt||0)*.25+(o.tilt||0)*.08);
-    spAddons(g,s,o,0);g.drawImage(im,x0,y0,w,h);const cx=0,cy=-s*.68,cr=dm.r*w;g.save();g.beginPath();g.arc(cx,cy,cr*.96,0,7);g.clip();g.fillStyle='#2a2060';g.fill();
+    spAddons(g,s,o,0);g.drawImage(typeof spSkin==="function"?spSkin(pn,im):im,x0,y0,w,h);const cx=0,cy=-s*.68,cr=dm.r*w;g.save();g.beginPath();g.arc(cx,cy,cr*.96,0,7);g.clip();g.fillStyle='#2a2060';g.fill();
     spPilot(g,cx,cy,cr,o);
     const gr=g.createRadialGradient(cx-cr*.35,cy-cr*.4,cr*.05,cx,cy,cr);gr.addColorStop(0,'rgba(255,255,255,.55)');gr.addColorStop(.5,'rgba(200,230,255,.12)');gr.addColorStop(1,'rgba(150,200,255,.3)');g.fillStyle=gr;g.fillRect(cx-cr,cy-cr,cr*2,cr*2);g.restore();g.restore()}
   else{
