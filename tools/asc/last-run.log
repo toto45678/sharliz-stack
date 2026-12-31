@@ -1,2 +1,54 @@
-### tools/asc/ranks15.py
-RANKS15_JSON {"il:בוסים": [6, 57], "il:חללית": [null, 132], "il:הרפתקה": [null, 186], "il:משחק ערימה": [null, 32], "il:קוביות": [null, 197], "il:בנייה": [null, 179], "il:בלוקים": [158, 194], "il:בוס": [100, 174], "il:מגדל": [81, 173], "il:מגדלים": [33, 110], "il:ערימה": [17, 83], "il:איזון": [139, 183], "us:stacker": [null, 149], "us:bosses": [null, 163], "us:spaceship": [null, 180], "us:stickers": [null, 185], "us:block": [null, 197], "us:drop": [null, 181], "us:build": [null, 191], "us:casual": [null, 184], "us:stack tower": [null, 168], "us:sharliz": [1, 64]}
+### tools/asc/xmas_scan.py
+VERSION 1.4 READY_FOR_SALE
+  fr-FR promo: Empile ta tour, bats 50 boss et pars dans l'espace ! 500 niveaux gratuits. Pas de loot box, et rien d'aléatoire n'est jamais vendu.
+  fr-FR description HIT: ['Noël'] | Les Sharliz se balancent sous la grue, et c'est toi qui décides quand les lâcher. Un toucher, un étage de plus. Est-ce que ça va tenir ?  • 500 niveaux en 6 saisons : jour, nuit, tempête, nouveaux mon
+  fr-FR whatsNew HIT: ['Noël'] | Préparez-vous : l'événement de Noël commence le 15 décembre !
+  es-MX promo: ¡Apila tu torre, vence a 50 jefes y vuela al espacio! 500 niveles gratis. Sin cajas de botín, y nunca se vende nada al azar.
+  es-MX description HIT: ['Navidad'] | Los Sharliz se balancean en la grúa y tú decides cuándo soltarlos. Un toque, un piso más. ¿Aguantará?  • 500 niveles en 6 temporadas: día, noche, tormenta, mundos nuevos, aventura y leyenda • 50 jefes
+  es-MX whatsNew HIT: ['Navidad'] | ¡Prepárate: el evento de Navidad empieza el 15 de diciembre!
+  he promo: 
+  he description HIT: ['חג המולד', 'היטי'] | השארליזים מרחפים מהמנוף, ואתם מחליטים מתי להפיל. נגיעה אחת, עוד קומה. יחזיק?  • 500 שלבים ב-6 עונות: יום, לילה, סערה, עולמות חדשים, הרפתקה ואגדה • 50 בוסים עם שמות ואופי, בוס בכל שלב עשירי • 42 מכשולי
+  he whatsNew HIT: ['חג המולד'] | מתכוננים: אירוע חג המולד מתחיל ב-15 בדצמבר!
+  he keywords HIT: ['היטי'] | ערימה,בלוקים,ילדים,בוס,מדבקות,פאזל,משפחה,ארקייד,איזון,קומות,רהיטים,קוביות,בנייה,מגדלים
+  de-DE promo: Stapel deinen Turm, besiege 50 Bosse und flieg ins All! 500 Level gratis. Keine Lootboxen, und nichts Zufälliges wird je verkauft.
+  de-DE description HIT: ['Weihnacht'] | Die Sharliz schwingen am Kran, und du entscheidest, wann du loslässt. Ein Tippen, ein Stockwerk mehr. Hält der Turm?  • 500 Level in 6 Staffeln: Tag, Nacht, Sturm, neue Welten, Abenteuer und Legende •
+  de-DE whatsNew HIT: ['Weihnacht'] | Macht euch bereit: Das Weihnachts-Event startet am 15. Dezember!
+  en-US promo: Christmas comes to the tower! From Dec 15, beat Yeti Freezy in the snow, earn candy canes and a Santa hat. Play free.
+  en-US description HIT: ['Christmas'] | Stack the Sharliz as high as you can!  Sharliz Tower is a one-tap stacking game. A Sharliz swings from the crane, you tap to drop it, and the tower grows floor by floor. Land it just right for a perfe
+  en-US whatsNew HIT: ['Christmas', 'Dec 15'] | Get ready: the Christmas event starts Dec 15!
+  ja promo: タワーを積み上げ、50体のボスを倒し、宇宙へ飛び立とう！500ステージ無料。ルートボックスなし、ランダムな商品は一切販売しません。
+  ja description HIT: ['クリスマス'] | クレーンでゆれるシャーリズを、好きなタイミングで落とそう。タップひとつで1階ずつ高くなる。さあ、タワーは持ちこたえられるかな？  • 6つのシーズンで500ステージ：昼、夜、嵐、新しい世界、冒険、伝説 • 名前と個性をもつ50体のボス。10ステージごとにボスが登場 • ゲームを変えるたくさんの障害物：風、氷、霧、ワープ、大砲、はちみつなど • 宇宙ステージ：ステージ89から、ボスの前に宇宙船で世界
+  ja whatsNew HIT: ['クリスマス'] | 準備はいい？クリスマスイベントは12月15日スタート！
+VERSION 1.3 READY_FOR_SALE
+  fr-FR promo: Empile ta tour, bats 50 boss et pars dans l'espace ! 500 niveaux gratuits. Pas de loot box, et rien d'aléatoire n'est jamais vendu.
+  fr-FR description HIT: ['Noël'] | Les Sharliz se balancent sous la grue, et c'est toi qui décides quand les lâcher. Un toucher, un étage de plus. Est-ce que ça va tenir ?  • 500 niveaux en 6 saisons : jour, nuit, tempête, nouveaux mon
+  fr-FR whatsNew HIT: ['Noël'] | Nouveau dans Sharliz Tower : • Des écrans plus fluides dans le garage, les albums d'autocollants, la boutique et le niveau bonus. • Noël approche : l'événement sous la neige commence le 15 décembre. •
+  de-DE promo: Stapel deinen Turm, besiege 50 Bosse und flieg ins All! 500 Level gratis. Keine Lootboxen, und nichts Zufälliges wird je verkauft.
+  de-DE description HIT: ['Weihnacht'] | Die Sharliz schwingen am Kran, und du entscheidest, wann du loslässt. Ein Tippen, ein Stockwerk mehr. Hält der Turm?  • 500 Level in 6 Staffeln: Tag, Nacht, Sturm, neue Welten, Abenteuer und Legende •
+  de-DE whatsNew HIT: ['Weihnacht'] | Neu in Sharliz Tower: • Flüssigere Bildschirme in der Garage, den Stickeralben, dem Shop und dem Bonuslevel. • Weihnachten kommt: Das Schnee-Event startet am 15. Dezember. • Viele kleine Verbesserunge
+  es-MX promo: ¡Apila tu torre, vence a 50 jefes y vuela al espacio! 500 niveles gratis. Sin cajas de botín, y nunca se vende nada al azar.
+  es-MX description HIT: ['Navidad'] | Los Sharliz se balancean en la grúa y tú decides cuándo soltarlos. Un toque, un piso más. ¿Aguantará?  • 500 niveles en 6 temporadas: día, noche, tormenta, mundos nuevos, aventura y leyenda • 50 jefes
+  es-MX whatsNew HIT: ['Navidad'] | Novedades en Sharliz Tower: • Pantallas más fluidas en el taller, los álbumes de estampas, la tienda y el nivel extra. • Ya viene la Navidad: el evento nevado empieza el 15 de diciembre. • Muchas pequ
+  he promo: 
+  he description HIT: ['חג המולד', 'היטי'] | השארליזים מרחפים מהמנוף, ואתם מחליטים מתי להפיל. נגיעה אחת, עוד קומה. יחזיק?  • 500 שלבים ב-6 עונות: יום, לילה, סערה, עולמות חדשים, הרפתקה ואגדה • 50 בוסים עם שמות ואופי, בוס בכל שלב עשירי • 42 מכשולי
+  he whatsNew HIT: ['חג המולד', 'שלג'] | חדש בשארליז טאואר: • מסכים חלקים יותר במוסך, באלבומי המדבקות, בחנות ובשלב הבונוס. • חג המולד מתקרב: האירוע המושלג נפתח ב-15 בדצמבר. • הרבה תיקונים קטנים.
+  he keywords HIT: ['היטי'] | ערימה,בלוקים,ילדים,בוס,בית,עיצוב,מדבקות,אלבום,דמויות,פאזל,משפחה,ארקייד,איזון,קומות,רהיטים
+  ja promo: タワーを積み上げ、50体のボスを倒し、宇宙へ飛び立とう！500ステージ無料。ルートボックスなし、ランダムな商品は一切販売しません。
+  ja description HIT: ['クリスマス'] | クレーンでゆれるシャーリズを、好きなタイミングで落とそう。タップひとつで1階ずつ高くなる。さあ、タワーは持ちこたえられるかな？  • 6つのシーズンで500ステージ：昼、夜、嵐、新しい世界、冒険、伝説 • 名前と個性をもつ50体のボス。10ステージごとにボスが登場 • ゲームを変えるたくさんの障害物：風、氷、霧、ワープ、大砲、はちみつなど • 宇宙ステージ：ステージ89から、ボスの前に宇宙船で世界
+  ja whatsNew HIT: ['クリスマス'] | Sharliz Towerの新機能： • ガレージ、シールアルバム、ショップ、ボーナスステージの画面がより快適に。 • もうすぐクリスマス：雪のイベントは12月15日にスタート。 • たくさんの細かな修正。
+  en-US promo: Christmas comes to the tower! From Dec 15, beat Yeti Freezy in the snow, earn candy canes and a Santa hat. Play free.
+  en-US description HIT: ['Christmas'] | Stack the Sharliz as high as you can!  Sharliz Tower is a one-tap stacking game. A Sharliz swings from the crane, you tap to drop it, and the tower grows floor by floor. Land it just right for a perfe
+  en-US whatsNew HIT: ['Christmas'] | New in Sharliz Tower: • Smoother screens in the Garage, the sticker books, the shop and the bonus stage. • Christmas is coming: the snowy event opens on December 15. • Lots of small fixes.
+VERSION 1.2 READY_FOR_SALE
+  he promo: בונים מגדל מדמויות שארליז מרחפות, מנצחים 50 בוסים ומעצבים בית משלכם. 500 שלבים בחינם. בלי קופסאות מזל, ושום דבר אקראי לא נמכר.
+  he description HIT: ['חג המולד', 'היטי'] | השארליזים מרחפים מהמנוף, ואתם מחליטים מתי להפיל. נגיעה אחת, עוד קומה. יחזיק?  • 500 שלבים ב-6 עונות: יום, לילה, סערה, עולמות חדשים, הרפתקה ואגדה • 50 בוסים עם שמות ואופי, בוס בכל שלב עשירי • 42 מכשולי
+  he whatsNew HIT: ['חג המולד', 'שלג'] | חדש בשארליז טאואר: • 500 שלבים: 2 עונות חדשות עם 20 עולמות חדשים, 20 בוסים חדשים ו-20 מכשולים חדשים, ואלבום מדבקות שני. • שלבי חלל: משלב 89 טסים בחללית מעל כל עולם לפני הבוס, ומשדרגים אותה במוסך החדש.
+  he keywords HIT: ['היטי'] | ערימה,בלוקים,ילדים,בוס,בית,עיצוב,מדבקות,אלבום,דמויות,פאזל,משפחה,ארקייד,איזון,קומות,רהיטים
+  en-US promo: Christmas comes to the tower! From Dec 15, beat Yeti Freezy in the snow, earn candy canes and a Santa hat. Play free.
+  en-US description HIT: ['Christmas'] | Stack the Sharliz as high as you can!  Sharliz Tower is a one-tap stacking game. A Sharliz swings from the crane, you tap to drop it, and the tower grows floor by floor. Land it just right for a perfe
+  en-US whatsNew HIT: ['Christmas', 'Dec 15', 'Yeti'] | New in Sharliz Tower: • 500 levels: 2 new seasons with 20 new worlds, 20 new bosses and 20 new obstacles, plus a second sticker book. • Space levels: from level 89, fly a spaceship over each world bef
+VERSION 1.1 READY_FOR_SALE
+  en-US promo: Christmas comes to the tower! From Dec 15, beat Yeti Freezy in the snow, earn candy canes and a Santa hat. Play free.
+VERSION 1.0 READY_FOR_SALE
+  en-US promo: Christmas comes to the tower! From Dec 15, beat Yeti Freezy in the snow, earn candy canes and a Santa hat. Play free.
+EVENT Christmas 2026 PAST 2026-12-01T12:00:00Z 2026-12-15T12:00:00Z 2026-12-26T20:00:00Z
