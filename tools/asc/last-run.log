@@ -1,15 +1,6 @@
-### tools/asc/promo_gen.py
-live 1.4
-  fr-FR desc line: • Événements de fêtes : Halloween et Noël, avec des niveaux et des prix spéciaux
-  es-MX desc line: • Eventos de fiestas: Halloween y Navidad, con niveles y premios especiales
-  he desc line: • אירועי חגים: ליל כל הקדושים וחג המולד, עם שלבים ופרסים מיוחדים
-  de-DE desc line: • Feiertags-Events: Halloween und Weihnachten, mit besonderen Leveln und Preisen
-  en-US desc line: A daily gift, weekly missions, a weekly tournament, the monthly Sharliz Pass, holiday events like Halloween and Christmas, and five arcade mini-games.
-  ja desc line: • 季節のイベント：ハロウィンとクリスマスに特別なステージと賞品
-promo PATCH 200 Stack your tower, beat 50 bosses, fly into space! 500 levels free. No loot boxes, and nothing random is ever sold.
- now fr-FR promo: Empile ta tour, bats 50 boss et pars dans l'espace ! 500 niveaux gratuits. Pas de loot box, et rien d'aléatoire n'est jamais vendu.
- now es-MX promo: ¡Apila tu torre, vence a 50 jefes y vuela al espacio! 500 niveles gratis. Sin cajas de botín, y nunca se vende nada al azar.
- now he promo: None
- now de-DE promo: Stapel deinen Turm, besiege 50 Bosse und flieg ins All! 500 Level gratis. Keine Lootboxen, und nichts Zufälliges wird je verkauft.
- now en-US promo: Stack your tower, beat 50 bosses, fly into space! 500 levels free. No loot boxes, and nothing random is ever sold.
- now ja promo: タワーを積み上げ、50体のボスを倒し、宇宙へ飛び立とう！500ステージ無料。ルートボックスなし、ランダムな商品は一切販売しません。
+### tools/asc/sales.py
+== SALES 2026-12-30 .. 2026-12-30 | days without a report: ['2026-12-30:404']
+-- units by product type / SKU (1/1F = first-time download, 7/7F = update, 3F = redownload, IA* = in-app purchase)
+-- first-time downloads by country: {}
+-- first-time downloads by day: {}
+-- proceeds (units x developer proceeds): {}
